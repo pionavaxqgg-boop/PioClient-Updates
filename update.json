@@ -1,18 +1,18 @@
 {
   "version": "1.0.0",
-  "sha256": "5f9ef681768159d71a9cfa1baeeef055017c3b3aa50faa1aa23d05281e14fe6e",
-  "sha1": "fa510b83cafeb9cb0f483bbaf736db467a7be473",
+  "sha256": "d5b612e4473a52482b6ed1e0bb6bf1fee99a15e589eaa624e813f2b2ab72c311",
+  "sha1": "618e7e01469d79bc9ec7a4239ce625e90d32124a",
   "jar_url": "PioClient-1.8.9-1.0.0.jar",
   "1.8.9": {
     "version": "1.0.0",
-    "sha256": "5f9ef681768159d71a9cfa1baeeef055017c3b3aa50faa1aa23d05281e14fe6e",
-    "sha1": "fa510b83cafeb9cb0f483bbaf736db467a7be473",
+    "sha256": "d5b612e4473a52482b6ed1e0bb6bf1fee99a15e589eaa624e813f2b2ab72c311",
+    "sha1": "618e7e01469d79bc9ec7a4239ce625e90d32124a",
     "jar_url": "PioClient-1.8.9-1.0.0.jar"
   },
   "1.21.4": {
     "version": "1.0.0",
-    "sha256": "83e7de5030403531526b9a98ad003d3fe9123560082bdf9fed932d6447b8ffe1",
-    "sha1": "eec97cfae3f2c972dc3876ee76abdd7a1a725ac6",
+    "sha256": "400dedc01a27c14f8c5e0ace383c7af62c901ab5c55a002ea96ebb7d9a2b112e",
+    "sha1": "f7192a1c44f0d80bbc615f6373c36650c9f4506b",
     "jar_url": "PioClient-1.21.4-1.0.0.jar"
   }
 }
